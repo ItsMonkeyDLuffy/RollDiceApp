@@ -1,16 +1,49 @@
-# secondapp
+# 🎲 Flutter Roll Dice App
 
-A new Flutter project.
+A beginner-friendly Flutter project where you can **roll a dice** at the tap of a button!  
+This app demonstrates the use of **custom widgets**, **stateful widgets**, and **beautiful gradient backgrounds** — all built with clean and simple Dart code.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🎨 Gradient background using `LinearGradient`
+- 🧩 Custom reusable widget (`GradientContainer`)
+- 🎲 Dynamic dice image that changes on button press
+- ⚡ Simple state management using `setState()`
+- 📱 Fully responsive Flutter UI
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- **Framework:** Flutter
+- **Language:** Dart
+- **IDE:** VS Code / Android Studio
+
+---
+
+## 🧠 Concepts Learned
+
+- Understanding `StatelessWidget` and `StatefulWidget`
+- Using constructors and parameters in widgets
+- Managing state with `setState()`
+- Adding local image assets to Flutter apps
+
+---
+
+<p float="left">
+
+  <img src="assets/images/screenshot.png" alt="Roll Dice App" width="250" />
+</p>
+
+---
+
+## 💬 Author
+
+**Vaibhav Gupta**  
+Learning Flutter | Building interactive UIs | Exploring mobile app development
+
+---
+
+⭐ **If you like this project, don’t forget to star the repo!**
